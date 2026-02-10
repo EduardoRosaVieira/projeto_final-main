@@ -1,0 +1,4 @@
+- [x] Set basename="/projeto_final" in BrowserRouter in App.js
+- [x] Remove the /projeto_final route in AppRoutes.js
+- [x] Add 404.html in public/ for GitHub Pages redirect
+- [x] Add redirect handling in index.js
